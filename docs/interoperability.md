@@ -79,6 +79,9 @@ whole subject, including boltless keyhole racking and what to ask a supplier, is
 - **Gastronorm (GN)** — the kitchen equivalent; see [Gastronorm](gastronorm.md).
 - **ISO shipping containers** — the top of the whole chain; see
   [The Shipping-Container Thesis](shipping-container-thesis.md).
+- **Pegboard / tool panels** — two incompatible grids. European industrial: steel,
+  square 9–10 mm holes on a 38 mm grid. US: round 1/4 in holes on 1 in centres. See
+  [Backing Systems](backing-systems.md).
 - **19-inch rack** — the same "pick a standard and everything fits" logic, for
   electronics, if you ever go down that road.
 

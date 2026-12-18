@@ -27,8 +27,17 @@ compatible with each other**. Choose the grid before you buy any accessories.
 
 ## Pegboard: the European and US standards
 
-There are two pegboard conventions worth knowing. Neither is a formal standard (no
-DIN/EN or ANSI document was found), but each is followed across its market's makers.
+> **Quick reference**
+>
+> - **European (industrial):** steel panel, **square holes 9–10 mm**, on a **38 mm
+>   grid** both ways (38.1 mm = 1.5 in at Bott).
+> - **US:** **round holes 1/4 in (6.4 mm)** on **1 in (25.4 mm) centres** in 1/4 in
+>   board; 3/16 in (4.8 mm) holes in 1/8 in board.
+> - Square = European industrial; round = US. The two are not cross-compatible.
+
+These are the two professional pegboard conventions; consumer and hobbyist boards are
+out of scope. Neither is a formal standard (no DIN/EN or ANSI document was found), but
+each is followed across its market's makers.
 
 | | **European industrial** | **US** |
 |---|---|---|
