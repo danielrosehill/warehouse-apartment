@@ -20,6 +20,14 @@ filling holes.
 Each backing system has its own hole or slot geometry, and **very few of them are
 compatible with each other**. Choose the grid before you buy any accessories.
 
+**Scope.** This chapter covers only systems built to a standard: a formal one (EIA-310),
+a convention shared across an industry's makers (the 38 mm tool-panel grid, US 1 in
+pegboard), or a professional manufacturer's documented system. Consumer and hobbyist
+products with one-off dimensions (IKEA, DIY-store own brands, garage-organiser ranges)
+are out of scope. Standard ecosystems aren't perfect; hooks don't always cross brands
+cleanly. They are still far better than consumer storage, which makes no compatibility
+promise at all.
+
 > Research status (2026-12-18): this compiles maker and retailer pages. Rows marked
 > **confirmed** were seen on a maker or retailer listing. Rows marked **uncertain**
 > are from community measurements, uncited sources or inference. Measure the actual
@@ -103,10 +111,9 @@ and baskets slide.
 | EU pitch | No EU maker page found | uncertain |
 | Panel | 2400 × 1200 mm, 16–18 mm MDF | confirmed (retailer) |
 | Load per groove | About 30 lb bare MDF, up to 100 lb with aluminium inserts (sources disagree) | uncertain |
-| Garage slatwall (Gladiator GearWall, Proslat, StoreWALL) | PVC/ABS panels, about 12 in high × 4 or 8 ft, proprietary hooks | confirmed (sizes); load claims conflict |
 
-**Storage or display?** Mostly retail display. The garage versions are the storage
-variant. Hooks are **not guaranteed to interchange** between makers.
+**Storage or display?** Mostly retail display; shop-fitting suppliers are the
+professional source. Hooks are **not guaranteed to interchange** between makers.
 
 **Office slatwall is a different system.** Ergotron's slatwall bracket fits
 office-furniture panel slatwall (Haworth, Knoll, Steelcase, Teknion, Evans) and is not
@@ -137,7 +144,6 @@ rail-based "modular shelving" you see in shops and offices.
 | System | Slot pitch | Notes | Status |
 |---|---|---|---|
 | Element System EL 50 | 50 mm | steel, rails 500–2000 mm, single and twin rows, up to about 55 kg per rail | confirmed (retailer) |
-| Regalux E32 (Bauhaus) | 32 mm | two-hole system | confirmed (retailer) |
 | Tegometall, Spur | not found | | uncertain |
 
 Pitch families are **proprietary per maker**: assume brackets don't cross systems.
@@ -174,5 +180,5 @@ Pitch families are **proprietary per maker**: assume brackets don't cross system
 - Louvred panels: [Zoro (Akro-Mils 30636)](https://www.zoro.com/akro-mils-steel-louvered-panel-516-in-d-x-20-in-h-x-36-in-w-gray-30636/i/G1487062), [Farnell datasheet](https://www.farnell.com/datasheets/2644070.pdf), [Thomasnet (hooks)](https://news.thomasnet.com/fullstory/louvered-panel-hooks-afford-flexible-display-customization-20044418)
 - Slatwall: [Displayarama](https://displayarama.com/product-category/slatwall-panels/), [Apex Display](https://apexdisplay.com.au/slatwall/)
 - Strut and racks: [RS (Unistrut)](https://uk.rs-online.com/web/p/plain-channels/7321688), [RackSolutions (EIA-310)](https://www.racksolutions.com/news/blog/what-is-a-19-inch-rack/); Ergotron: [slatwall bracket](https://m.cdw.com/product/ergotron-slatwall-mounting-bracket/240263), [Wall Track](https://www.staples.com/ergotron-wall-track-10-mounting-system-silver-31-016-182/product_24583334)
-- Wall rails: [Element System EL 50](https://www.bauhaus.info/regaltraeger-regalschienen/element-system-wandschiene-el-50/p/10582449), [Galaxus](https://www.galaxus.ch/en/s4/product/element-system-wandschiene-shelf-brackets-6049210), [Regalux E32](https://www.bauhaus.info/regalschienen/regalux-wandschiene-e32/p/30676675)
+- Wall rails: [Element System EL 50](https://www.bauhaus.info/regaltraeger-regalschienen/element-system-wandschiene-el-50/p/10582449), [Galaxus](https://www.galaxus.ch/en/s4/product/element-system-wandschiene-shelf-brackets-6049210)
 
