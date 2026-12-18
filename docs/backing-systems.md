@@ -25,56 +25,44 @@ compatible with each other**. Choose the grid before you buy any accessories.
 > are from community measurements, uncited sources or inference. Measure the actual
 > part before ordering accessories.
 
-## The European pegboard: square holes on a 38 mm grid
+## Pegboard: the European and US standards
 
-Ask for "pegboard" in Europe and you will get either consumer round-hole board or
-IKEA SKÅDIS. The **industrial** European standard is a different product: a steel
-**perforated tool panel** (German *Lochplatte*, *Lochwand*; Kappes calls its range
-*RasterPlan*) with **square holes**.
+There are two pegboard conventions worth knowing. Neither is a formal standard (no
+DIN/EN or ANSI document was found), but each is followed across its market's makers.
 
-| Property | Value | Status |
+| | **European industrial** | **US** |
 |---|---|---|
-| Hole shape | Square | confirmed |
-| Hole size | 9 × 9 to 10 × 10 mm, depending on maker (Treston 9 × 9; Bott 9.2 × 9.2; Kappes/Dringenberg 10 × 10). Hooks are sold as fitting "8 × 8 to 10 × 10 mm". | confirmed |
-| Pitch | **38 mm** centre to centre, horizontally and vertically. Bott specifies 38.1 mm, which is exactly 1.5 in. | confirmed |
-| Material | Powder-coated sheet steel, about 1.25 mm, with folded edges | confirmed (Kappes) |
-| Panel sizes | Kappes RasterPlan: 450 mm high × 500 / 1000 / 1500 / 2000 mm wide. Bott Perfo: 457 × 495, 457 × 991, 1000 × 1845 mm. | confirmed |
-| Formal standard | None found (no DIN/EN). It is a de-facto convention shared across makers. | inferred |
-| Confirmed makers | Kappes, Dringenberg, Güde, ADB, Wolpart, Bott (Perfo), Treston, SAM, Hoffmann (lists 37 mm) | confirmed |
+| Product | Steel perforated tool panel (German *Lochplatte*, *Lochwand*; Kappes: *RasterPlan*) | Hardboard pegboard (originally Masonite "Peg-Board"); steel versions too |
+| Hole shape | **Square** | **Round** |
+| Hole size | **9 × 9 to 10 × 10 mm** (Treston 9 × 9; Bott 9.2 × 9.2; Kappes/Dringenberg 10 × 10). Hooks are sold as fitting "8 × 8 to 10 × 10 mm". | **1/4 in (6.4 mm)** in 1/4 in board; **3/16 in (4.8 mm)** in 1/8 in board |
+| Pitch | **38 mm** centre to centre, both directions. Bott specifies 38.1 mm, exactly 1.5 in. | **1 in (25.4 mm)** centre to centre |
+| Material | Powder-coated sheet steel, about 1.25 mm, folded edges | Hardboard 1/8, 3/16 or 1/4 in; steel e.g. Wall Control, 20 ga, 3/4 in flange |
+| Panel sizes | Kappes: 450 mm high × 500 / 1000 / 1500 / 2000 mm. Bott Perfo: 457 × 495, 457 × 991, 1000 × 1845 mm. | 2 × 4 ft and 4 × 8 ft sheets; Wall Control steel panels have fixing holes on 16 in stud centres |
+| Status | de-facto convention (inferred: no DIN/EN found) | de-facto convention (inferred: no standards body found) |
+| Makers (confirmed) | Kappes, Dringenberg, Güde, ADB, Wolpart, Bott, Treston, SAM, Hoffmann (lists 37 mm) | DPI, Alexandria Moulding, Wall Control, McMaster stock |
 
-**What this means in practice:**
+**The two don't mix.** 38 mm is not a multiple of 25.4 mm, and square 10 mm holes
+don't hold round 1/4 in pegs. No adapters were found (inferred from the geometry).
+Within the US system, hook gauge must match board thickness: 1/8 in hooks are loose
+in 1/4 in board.
+
+**What the European grid means in practice:**
 
 - **One grid across the trade.** Workbench rear panels from Treston, Bott, SAM and
-  Hoffmann use the same 38 mm square-hole grid as wall tool panels. Hooks and holders
-  are sold as interchangeable across brands. This is the closest thing Europe has to
-  a pegboard standard.
+  Hoffmann use the same 38 mm square-hole grid as wall tool panels, and hooks and
+  holders are sold as interchangeable across brands.
 - **The workbench "pegboard back"** in industrial catalogues is this panel. It is not
   only for screen-free work. Treston sells **VESA 75/100 monitor holders**, including
-  a double-arm one, that clip into the perforated panel. A workstation built this way
-  is the "panel behind the desk" layout seen in control rooms, using catalogue parts.
+  a double-arm one, that clip into the perforated panel. That is the control-room
+  "panel behind the desk" layout, using catalogue parts.
 - **Watch for look-alikes.** A *Euro-Lochung / Schlüssellochung* sold at **45 mm**
   pitch is a different system and does not take 38 mm hooks (uncertain, single
   seller). Kappes also sells combined hole-and-slot panels; dimensions not verified.
 - **Israel:** no local source of 38 mm panels found yet (searched פגבורד and לוח
   כלים מחורר). Order from EU suppliers, or ask industrial workbench distributors
-  that carry Treston or Bott. Treat Israeli availability as unverified.
+  that carry Treston or Bott. Israeli availability is unverified.
 
-## The other pegboard grids
-
-| System | Holes | Pitch | Panels | Status |
-|---|---|---|---|---|
-| **US pegboard** (hardboard) | Round, 1/4 in (6.4 mm) on 1/4 in board; 3/16 in on 1/8 in board | **1 in (25.4 mm)** | 2 × 4 ft, 4 × 8 ft | confirmed; no formal standard body found |
-| **US metal pegboard** (Wall Control) | Round 1/4 in + vertical slots | 1 in | 20 ga steel, 3/4 in flange, holes on 16 in stud centres | confirmed |
-| **Metric round pegboard** | Round, 4 or 6 mm | 25 mm | varies | uncertain |
-| **IKEA SKÅDIS** | Slots about 5 × 15 mm | about 40 mm, alternate rows offset 20 mm | 56 × 56, 36 × 56, 76 × 56 cm, about 5 mm fibreboard | sizes confirmed; geometry from community measurements |
-
-**Compatibility:** none of these fit each other. 38 mm is not a multiple of 25.4 mm,
-and square 10 mm holes don't take round 6 mm pegs. No adapters were found (inferred
-from the geometry). SKÅDIS takes only SKÅDIS or 3D-printed hooks. US hooks don't
-reliably fit between board thicknesses either: 1/8 in hooks in 1/4 in board are
-loose.
-
-For our existing SKÅDIS-on-shelving build, see
+For mounting a panel on the side face of shelving, see
 [Industrial Shelving → The side face is storage too](industrial-shelving.md#the-side-face-is-storage-too).
 
 ## Louvred panels (for pick bins)
@@ -154,7 +142,6 @@ Pitch families are **proprietary per maker**: assume brackets don't cross system
   the bins you already own.
 - **Shelving above existing racking:** twin-slot wall rails. Buy the whole system
   from one maker.
-- **Cheap and light-duty:** SKÅDIS, accepting that it is a closed system.
 - **Racked electronics:** 19 in rail, the only true standard in this chapter.
 
 ## Open questions
@@ -175,8 +162,8 @@ Pitch families are **proprietary per maker**: assume brackets don't cross system
 - Bott Perfo: [directindustry.com](https://www.directindustry.com/prod/bott/product-16827-2850725.html), [wickes.co.uk](https://wickes.co.uk/Bott-Perfo-Panel---457-x-495mm/p/287606); cubio catalogue: [bott.de PDF](https://www.bott.de/content/download/1581/file/cubio_Hauptkatalog_2023_DE_AT_CH_web.pdf)
 - SAM: [RS](https://uk.rs-online.com/web/p/workbench-accessories/2848978); Hoffmann: [hoffmann-group.com](https://www.hoffmann-group.com/IN/en/hin/Workstations-and-storage/Workbenches-and-workstations/Perforated-back-panels/p/920365); Lista catalogue: [PDF](https://www.lista.com/userdata/Services/Downloads/Kataloge/LISTA%20Katalog/Kapitel%20EN/lis-kat-106-167-aps-wb-en-low.pdf)
 - US pegboard: [Wikipedia](https://en.wikipedia.org/wiki/Pegboard), [McMaster](https://www.mcmaster.com/products/3079A14/), [Alexandria Moulding](https://www.doitbest.com/product/196567/alexandria-moulding-2-ft-x-4-ft-x-3-16-in-brown-mdf-pegboard-196567/), [Wall Control FAQ](https://wallcontrol.com/FAQ.htm)
-- SKÅDIS: [IKEA](https://www.ikea.com/gb/en/p/skadis-pegboard-white-00320803/), [pegboardly.com](https://pegboardly.com/skadis/skadis-sizes-and-dimensions), [getfitprint.app](https://getfitprint.app/guides/ikea-skadis-dimensions)
 - Louvred panels: [Zoro (Akro-Mils 30636)](https://www.zoro.com/akro-mils-steel-louvered-panel-516-in-d-x-20-in-h-x-36-in-w-gray-30636/i/G1487062), [Farnell datasheet](https://www.farnell.com/datasheets/2644070.pdf), [Thomasnet (hooks)](https://news.thomasnet.com/fullstory/louvered-panel-hooks-afford-flexible-display-customization-20044418)
 - Slatwall: [Displayarama](https://displayarama.com/product-category/slatwall-panels/), [Apex Display](https://apexdisplay.com.au/slatwall/)
 - Strut and racks: [RS (Unistrut)](https://uk.rs-online.com/web/p/plain-channels/7321688), [RackSolutions (EIA-310)](https://www.racksolutions.com/news/blog/what-is-a-19-inch-rack/); Ergotron: [slatwall bracket](https://m.cdw.com/product/ergotron-slatwall-mounting-bracket/240263), [Wall Track](https://www.staples.com/ergotron-wall-track-10-mounting-system-silver-31-016-182/product_24583334)
 - Wall rails: [Element System EL 50](https://www.bauhaus.info/regaltraeger-regalschienen/element-system-wandschiene-el-50/p/10582449), [Galaxus](https://www.galaxus.ch/en/s4/product/element-system-wandschiene-shelf-brackets-6049210), [Regalux E32](https://www.bauhaus.info/regalschienen/regalux-wandschiene-e32/p/30676675)
+

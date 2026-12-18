@@ -132,15 +132,12 @@ A build that works:
 - **Top half — louvred panel** carrying pick bins. A 60 cm-wide panel spans the side
   face of a 60 cm-deep unit exactly, and bolts through the keyholes with M6/M8 bolts
   and fender washers.
-- **Bottom half — pegboard** for tools and flat items. IKEA **SKÅDIS** is the cheap
-  route, with one catch worth knowing: every SKÅDIS board is **56 cm** on one side,
-  and on our units the keyhole centres are **58 cm** apart across the 60 cm face — so
-  the bolt holes fall *outside* the board. Fix two vertical battens to the keyholes at
-  58 cm and screw the board to those. That's the better build anyway, since SKÅDIS
-  needs 15–20 mm of standoff for its hooks.
-- **Hole grids differ by system.** SKÅDIS, US pegboard and the European 38 mm
-  square-hole steel panel are mutually incompatible; see
-  [Backing Systems](backing-systems.md) before buying hooks.
+- **Bottom half — pegboard** for tools and flat items: a steel 38 mm square-hole
+  tool panel (see [Backing Systems](backing-systems.md) for the grid and sizes). A
+  500 mm-wide panel (Kappes 500 × 450, Bott 457 × 495) is narrower than the keyhole
+  spacing: on our units the keyhole centres are **58 cm** apart across the 60 cm face,
+  so the bolt holes fall *outside* the board. Fix two vertical battens to the keyholes
+  at 58 cm and screw the panel to those; the battens also give the standoff hooks need.
 - **Measure your own keyhole spacing before ordering anything.** 58 cm is what our
   60 cm units happen to use (slots inset ~1 cm from each edge); it is not a standard.
 
