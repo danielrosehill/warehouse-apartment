@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Pegboard dimensions: European vs US</title>
+<link rel="stylesheet" href="common.css">
+<style>
+  th.eu { background: #dfe8f3; color: #1f3a5f; } th.us { background: #f6e3dc; color: #8a2b0f; }
+  .gauges { display: flex; gap: 8mm; justify-content: center; align-items: flex-start; margin: 1mm 0; }
+  .gauges figure { margin: 0; text-align: center; font-size: 8.2pt; }
+  .board-eu { fill: #e6ebf0; stroke: #1f3a5f; stroke-width: 0.3; }
+  .board-us { fill: #efe3cf; stroke: #8a5a1c; stroke-width: 0.3; }
+  .hole { fill: #fff; stroke: #111; stroke-width: 0.25; }
+  .dim { stroke: #c0392b; stroke-width: 0.25; fill: none; }
+  .dt { font-size: 3.2px; fill: #c0392b; }
+  .k { font-weight: 700; }
+  .c { color: #1e7b34; font-weight: 700; } .i { color: #b9770e; font-weight: 700; }
+  td ul { margin: 0; } .acc td { font-size: 8.7pt; line-height: 1.22; } .acc li { margin: 0.3mm 0; }
+  td.k { white-space: nowrap; }
+  body { font-size: 12pt; } table td, table th { font-size: 12pt; padding: 2mm 3mm; } h2 { margin-top: 7mm; }
+</style></head>
+<body>
+<h1>Pegboard dimensions</h1>
+<p class="sub">Simplified from <i>pegboard-standards.pdf</i>. The two grids don't mix.</p>
+
+<h2>Grid</h2>
+<table>
+  <tr><th></th><th class="eu">European (square hole)</th><th class="us">US (round hole)</th></tr>
+  <tr><td class="k">Hole</td><td><b>10 × 10 mm</b> square (9–9.2 on some makes)</td><td><b>ø 1/4 in</b> (~7.1 mm actual)</td></tr>
+  <tr><td class="k">Pitch</td><td><b>38 mm</b> both ways</td><td><b>25.4 mm</b> (1 in) both ways</td></tr>
+  <tr><td class="k">Gap between holes</td><td>28 mm</td><td>~18 mm</td></tr>
+  <tr><td class="k">Board</td><td>steel 1.0–1.25 mm</td><td>hardboard 1/8 or 1/4 in</td></tr>
+  <tr><td class="k">Panel sizes</td><td>450–457 high × 495 / 500 / 991 / 1000 / 1500</td><td>2 × 4 ft, 4 × 8 ft, 16 × 32 in</td></tr>
+</table>
+
+<h2>European hooks</h2>
+<table>
+  <tr><td class="k">Base plate</td><td>single 20 × 60 mm, double 60 × 60 mm</td></tr>
+  <tr><td class="k">Hook wire</td><td>ø 6 mm; lengths 50 / 75 / 100 / 150 mm; double hooks 28 mm apart</td></tr>
+  <tr><td class="k">Holding pins</td><td>ø 4 mm, 25–100 mm</td></tr>
+  <tr><td class="k">Space behind board</td><td>about 15–20 mm so the hooks can engage (estimate)</td></tr>
+</table>
+
+<h3>Actual-size gauges: print at 100 %, hold against your board, buy hooks for that grid only (no EU↔US adapters exist)</h3>
+<div class="gauges">
+  <figure>
+    <svg width="96mm" height="21mm" viewBox="0 0 96 21">
+      <rect class="board-eu" x="0" y="0" width="96" height="21" rx="1"/>
+      <g transform="translate(5,3)">
+        <rect class="hole" x="0" y="0" width="10" height="10"/><rect class="hole" x="38" y="0" width="10" height="10"/><rect class="hole" x="76" y="0" width="10" height="10"/>
+        <path class="dim" d="M5 14 H43 M5 12.5 V15.5 M43 12.5 V15.5"/><text class="dt" x="14" y="17.5">38 mm pitch</text>
+        <text class="dt" x="50" y="17.5">holes 10 × 10 mm</text>
+      </g>
+    </svg>
+    <figcaption><b class="eu">European</b>: square 10 mm, 38 mm both ways</figcaption>
+  </figure>
+  <figure>
+    <svg width="66mm" height="21mm" viewBox="0 0 66 21">
+      <rect class="board-us" x="0" y="0" width="66" height="21" rx="1"/>
+      <g transform="translate(7.6,7)">
+        <circle class="hole" cx="0" cy="0" r="3.56"/><circle class="hole" cx="25.4" cy="0" r="3.56"/><circle class="hole" cx="50.8" cy="0" r="3.56"/>
+        <path class="dim" d="M0 6 H25.4 M0 4.5 V7.5 M25.4 4.5 V7.5"/><text class="dt" x="1" y="11.5">1 in = 25.4 mm</text>
+        <text class="dt" x="27" y="11.5">ø 9/32 in (7.1 mm)</text>
+      </g>
+    </svg>
+    <figcaption><b class="us">US</b>: round 1/4 in, 1 in both ways</figcaption>
+  </figure>
+</div>
+
+<p class="sub" style="margin-top:6mm">Warehouse Apartment · Pegboard dimensions · 2026-12-18</p>
+</body></html>

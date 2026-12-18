@@ -5,6 +5,7 @@ Single-sided A4 sheets to print and pin up next to the storage they describe. Ea
 | Sheet | PDF | Source | What it covers |
 |---|---|---|---|
 | Pegboard: European vs US | [`pegboard-standards.pdf`](pegboard-standards.pdf) | [`src/pegboard-standards.html`](src/pegboard-standards.html) | Hole shape, size and pitch of the European 38 mm square-hole panel and the US 1 in round-hole pegboard; actual-size gauges; how standard hooks and holders mount on each |
+| Pegboard dimensions | [`pegboard-dimensions.pdf`](pegboard-dimensions.pdf) | [`src/pegboard-dimensions.html`](src/pegboard-dimensions.html) | Simplified version of the pegboard sheet: grid and hook dimensions only, larger type, same actual-size gauges (2026-12-18) |
 | Eurobox sizes | [`eurobox-sizes.pdf`](eurobox-sizes.pdf) | [`src/eurobox-sizes.html`](src/eurobox-sizes.html) | The 600 × 400 footprint family, outer/inner dimensions, pallet counts, heights, Israeli L-W-H shop codes |
 | Huliot WORK bins | [`huliot-work-bins.pdf`](huliot-work-bins.pdf) | none (HTML source not kept) | Sizes XL and #1–#4 of the Huliot/Logistiplast WORK picking bins, with part numbers and W × D × H in cm |
 
