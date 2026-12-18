@@ -37,6 +37,7 @@ case "$LANG_CODE" in
       docs/cost-of-ownership.md
       docs/picking-and-sorting-bins.md
       docs/industrial-shelving.md
+      docs/backing-systems.md
       docs/moving-equipment.md
       docs/pallets-elevators-biomechanics.md
       docs/gastronorm.md

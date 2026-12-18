@@ -80,6 +80,7 @@ against the shelving.
 | Doc | Covers |
 |-----|--------|
 | [**Industrial Shelving**](docs/industrial-shelving.md) | Depth, beam length, boltless keyhole racking, decking, load, using the side face |
+| [**Backing Systems**](docs/backing-systems.md) | Pegboard grids (EU 38 mm square-hole vs US 1 in), louvred panels, slatwall, strut, rails |
 | [**Moving Equipment**](docs/moving-equipment.md) | Dollies, ratchet straps, improvised rolling cart |
 | [**Pallets, Elevators & Biomechanics**](docs/pallets-elevators-biomechanics.md) | Why palletizing is non-linear; why elevator depth dominates a move |
 | [**Where's My Box**](docs/wheres-my-box.md) | The QR-code inventory layer |

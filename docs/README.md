@@ -35,6 +35,7 @@ Back to the [project overview](../README.md) · [PDF edition](../pdf/warehouse-a
 | Doc | Covers |
 |-----|--------|
 | [Industrial Shelving](industrial-shelving.md) | Depth, beam length, boltless keyhole racking, decking, load, using the side face |
+| [Backing Systems](backing-systems.md) | Pegboard grids (EU 38 mm square-hole vs US 1 in), louvred panels, slatwall, strut, rails |
 | [Moving Equipment](moving-equipment.md) | Dollies, ratchet straps, improvised rolling cart |
 | [Pallets, Elevators & Biomechanics](pallets-elevators-biomechanics.md) | Why palletizing is non-linear; why elevator depth dominates a move |
 | [Where's My Box](wheres-my-box.md) | The QR-code inventory layer |

@@ -138,6 +138,9 @@ A build that works:
   the bolt holes fall *outside* the board. Fix two vertical battens to the keyholes at
   58 cm and screw the board to those. That's the better build anyway, since SKÅDIS
   needs 15–20 mm of standoff for its hooks.
+- **Hole grids differ by system.** SKÅDIS, US pegboard and the European 38 mm
+  square-hole steel panel are mutually incompatible; see
+  [Backing Systems](backing-systems.md) before buying hooks.
 - **Measure your own keyhole spacing before ordering anything.** 58 cm is what our
   60 cm units happen to use (slots inset ~1 cm from each edge); it is not a standard.
 
