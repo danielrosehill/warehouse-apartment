@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Eurobox sizes: quick reference</title>
+<link rel="stylesheet" href="common.css">
+<style>
+  .tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6mm; margin: 1mm 10mm 0; }
+  td, th { white-space: nowrap; } td .note { white-space: normal; }
+  .pallet { width: 66%; display: block; margin: 0 auto; }
+  .tiles figure { margin: 0; text-align: center; font-size: 8.4pt; }
+  .tiles figcaption b { font-size: 9.6pt; }
+  .r { fill: #dfe8f3; stroke: #1f3a5f; stroke-width: 3; }
+  .o { fill: none; stroke: #111; stroke-width: 6; }
+  .lbl { font-size: 46px; fill: #1f3a5f; text-anchor: middle; dominant-baseline: middle; }
+  .pal { fill: #f1e4cf; stroke: #8a5a1c; stroke-width: 6; }
+  .big { font-size: 13pt; font-weight: 700; }
+</style></head>
+<body>
+<h1>Eurobox sizes: quick reference</h1>
+<p class="sub">Euro stacking containers (Eurobox, <i>Euro-Stapelbehälter</i>, KLT) all start from one module,
+<b>600 × 400 mm</b>, which is a quarter of a EUR/EPAL pallet (1200 × 800 mm). Every other size divides it evenly,
+so mixed sizes still tile shelves and pallets with nothing wasted.</p>
+
+<h2>1 · The footprint family (all tile into 600 × 400)</h2>
+<div class="tiles">
+  <figure>
+    <svg viewBox="-10 -10 620 420" width="100%"><rect class="r" x="0" y="0" width="600" height="400"/>
+      <text class="lbl" x="300" y="200">600 × 400</text></svg>
+    <figcaption><b>600 × 400</b><br>full Euro · 1 per module</figcaption>
+  </figure>
+  <figure>
+    <svg viewBox="-10 -10 620 420" width="100%">
+      <rect class="r" x="0" y="0" width="300" height="400"/><rect class="r" x="300" y="0" width="300" height="400"/>
+      <text class="lbl" x="150" y="200">400×300</text><text class="lbl" x="450" y="200">400×300</text>
+      <rect class="o" x="0" y="0" width="600" height="400"/></svg>
+    <figcaption><b>400 × 300</b><br>half Euro · 2 per module</figcaption>
+  </figure>
+  <figure>
+    <svg viewBox="-10 -10 620 420" width="100%">
+      <rect class="r" x="0" y="0" width="300" height="200"/><rect class="r" x="300" y="0" width="300" height="200"/>
+      <rect class="r" x="0" y="200" width="300" height="200"/><rect class="r" x="300" y="200" width="300" height="200"/>
+      <text class="lbl" x="150" y="100">300×200</text><text class="lbl" x="450" y="100">300×200</text>
+      <text class="lbl" x="150" y="300">300×200</text><text class="lbl" x="450" y="300">300×200</text>
+      <rect class="o" x="0" y="0" width="600" height="400"/></svg>
+    <figcaption><b>300 × 200</b><br>quarter Euro · 4 per module</figcaption>
+  </figure>
+  <figure>
+    <svg viewBox="-10 -10 620 420" width="100%">
+      <g>
+        <rect class="r" x="0" y="0" width="150" height="200"/><rect class="r" x="150" y="0" width="150" height="200"/>
+        <rect class="r" x="300" y="0" width="150" height="200"/><rect class="r" x="450" y="0" width="150" height="200"/>
+        <rect class="r" x="0" y="200" width="150" height="200"/><rect class="r" x="150" y="200" width="150" height="200"/>
+        <rect class="r" x="300" y="200" width="150" height="200"/><rect class="r" x="450" y="200" width="150" height="200"/>
+      </g>
+      <rect class="o" x="0" y="0" width="600" height="400"/></svg>
+    <figcaption><b>200 × 150</b><br>eighth Euro · 8 per module</figcaption>
+  </figure>
+</div>
+
+<h2>2 · Sizes, real dimensions and pallet counts</h2>
+<table>
+  <tr><th>Nominal (mm)</th><th class="num">Outer (mm)</th><th class="num">Inner (mm)</th>
+      <th class="num">Per module</th><th class="num">Per layer, EUR 1200×800</th><th class="num">Per layer, ISO 1200×1000</th></tr>
+  <tr><td>800 × 600</td><td class="num">800 × 600</td><td class="num">752 × 552</td><td class="num">(2 modules)</td><td class="num">2</td><td class="num">2 (+200 mm strip)</td></tr>
+  <tr><td><b>600 × 400</b></td><td class="num">594 × 396</td><td class="num">544 × 364</td><td class="num">1</td><td class="num"><b>4</b></td><td class="num"><b>5</b></td></tr>
+  <tr><td>400 × 300</td><td class="num">396 × 297</td><td class="num">346 × 265</td><td class="num">2</td><td class="num">8</td><td class="num">10</td></tr>
+  <tr><td>300 × 200</td><td class="num">297 × 198</td><td class="num">243 × 162</td><td class="num">4</td><td class="num">16</td><td class="num">20</td></tr>
+  <tr><td>200 × 150</td><td class="num">n/a</td><td class="num">n/a</td><td class="num">8</td><td class="num">32</td><td class="num">40</td></tr>
+</table>
+<p class="note">Outer sizes run a few mm under nominal so boxes tile with play. Outer/inner from the VDA KLT figures (Wikipedia, boxic24);
+generic Euroboxes differ by a few mm per maker. Pallet counts are arithmetic.</p>
+
+<div class="cols">
+<div>
+<h2>3 · Heights</h2>
+<table>
+  <tr><th>Convention</th><th style="white-space:normal">Heights (outer, mm)</th></tr>
+  <tr><td><b>Generic Eurobox</b><br><span class="note">Auer, Schoeller, Huliot/Logistiplast</span></td>
+      <td style="white-space:normal">120 · 170 · 220/230 · 270 · 320/340 · 420<br><span class="note">common catalogue heights, not a published standard</span></td></tr>
+  <tr><td><b>VDA KLT</b> (VDA 4500)</td>
+      <td style="white-space:normal">147.5 (normal) · 280 (high)<br><span class="note">stack pitch 132.5 / 265 mm + 15 mm foot overlap; also listed 120, 174, 213</span></td></tr>
+</table>
+<h3>Israeli shop codes</h3>
+<p>Boxes are named by L-W-H in cm: <span class="big">604023</span> = 600 × 400 × 230 mm.
+Likewise <b>604034</b> = 600 × 400 × 340, <b>403017</b> = 400 × 300 × 170.</p>
+</div>
+<div>
+<h2>4 · On the pallet</h2>
+<svg class="pallet" viewBox="-10 -10 1220 820">
+  <rect class="pal" x="0" y="0" width="1200" height="800"/>
+  <rect class="r" x="0" y="0" width="600" height="400"/><rect class="r" x="600" y="0" width="600" height="400"/>
+  <rect class="r" x="0" y="400" width="600" height="400"/>
+  <rect class="r" x="600" y="400" width="300" height="400"/><rect class="r" x="900" y="400" width="300" height="400"/>
+  <text class="lbl" x="300" y="200" style="font-size:60px">600×400</text>
+  <text class="lbl" x="900" y="200" style="font-size:60px">600×400</text>
+  <text class="lbl" x="300" y="600" style="font-size:60px">600×400</text>
+  <text class="lbl" x="750" y="600" style="font-size:44px">400×300</text>
+  <text class="lbl" x="1050" y="600" style="font-size:44px">400×300</text>
+</svg>
+<p class="note">EUR pallet 1200 × 800: four 600 × 400 per layer, or any mix of the fractions. Keep load height to about 1.0–1.2 m.</p>
+</div>
+</div>
+
+<h2>5 · Rules that save money</h2>
+<ul>
+  <li><b>Footprint is shared, stacking is not.</b> Boxes lock onto boxes from the <b>same maker and range</b>. Different moulds rest on each other but don't seat.</li>
+  <li><b>"Eurobox" ≠ KLT.</b> Eurobox is the generic name for anything on the 600 × 400 module; KLT means built to VDA 4500 (automotive). Most Euroboxes aren't KLTs.</li>
+  <li><b>US totes don't mix.</b> 24 × 16 in = 609.6 × 406.4 mm: they sit on a Euro rim but don't lock.</li>
+  <li><b>Lids are per footprint.</b> Flat lids and attached-lid containers (ALC, e.g. 600 × 400 × 291 / 410) share the 600 × 400 footprint.</li>
+</ul>
+
+<footer><span>Warehouse Apartment · Eurobox sizes</span><span>Sources: Wikipedia "Euro container", boxic24 KLT guide · 2026-12-18</span></footer>
+</body></html>

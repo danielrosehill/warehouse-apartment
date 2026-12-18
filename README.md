@@ -13,7 +13,7 @@ permalink: /
 Euro pallets, boltless racking, picking bins, dollies — instead of consumer storage
 products.
 
-[**Read the manual**](#the-manual) · [**Eurobox calculator**](https://danielrosehill.github.io/storage-container-calculator/) · [**PDF edition**](pdf/warehouse-apartment.en.pdf) · [**Photos**](photos/)
+[**Read the manual**](#the-manual) · [**Eurobox calculator**](https://danielrosehill.github.io/storage-container-calculator/) · [**PDF edition**](pdf/warehouse-apartment.en.pdf) · [**A4 printouts**](printouts/) · [**Photos**](photos/)
 
 </div>
 
@@ -183,6 +183,8 @@ metadata-stripped — live in [`photos/`](photos/), organized by theme.
 A typeset, printable edition is generated from the same markdown via
 [Typst](https://typst.app/): **[`pdf/warehouse-apartment.en.pdf`](pdf/warehouse-apartment.en.pdf)**
 (rebuild with `pdf/build.sh`). Photos are embedded throughout.
+
+One-page A4 reference sheets (pegboard standards, Eurobox sizes, Huliot WORK bins) are in [`printouts/`](printouts/).
 
 ## Status
 

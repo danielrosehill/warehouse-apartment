@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Pegboard: European vs US quick reference</title>
+<link rel="stylesheet" href="common.css">
+<style>
+  th.eu { background: #dfe8f3; color: #1f3a5f; } th.us { background: #f6e3dc; color: #8a2b0f; }
+  .gauges { display: flex; gap: 8mm; justify-content: center; align-items: flex-start; margin: 1mm 0; }
+  .gauges figure { margin: 0; text-align: center; font-size: 8.2pt; }
+  .board-eu { fill: #e6ebf0; stroke: #1f3a5f; stroke-width: 0.3; }
+  .board-us { fill: #efe3cf; stroke: #8a5a1c; stroke-width: 0.3; }
+  .hole { fill: #fff; stroke: #111; stroke-width: 0.25; }
+  .dim { stroke: #c0392b; stroke-width: 0.25; fill: none; }
+  .dt { font-size: 3.2px; fill: #c0392b; }
+  .k { font-weight: 700; }
+  .c { color: #1e7b34; font-weight: 700; } .i { color: #b9770e; font-weight: 700; }
+  td ul { margin: 0; } .acc td { font-size: 8.7pt; line-height: 1.22; } .acc li { margin: 0.3mm 0; }
+  td.k { white-space: nowrap; }
+</style></head>
+<body>
+<h1>Pegboard: European vs US</h1>
+<p class="sub" style="margin-bottom:2mm">Two professional conventions, followed across each market's makers. Neither is a formal DIN/EN or ANSI standard.
+<b>They don't mix:</b> 38 mm is not a multiple of 25.4 mm, and round pegs don't hold in square holes.</p>
+
+<h2>1 · The grid</h2>
+<table>
+  <tr><th></th><th class="eu">European industrial (<i>Lochplatte, Lochwand</i>)</th><th class="us">US (<i>pegboard</i>)</th></tr>
+  <tr><td class="k">Hole shape</td><td><b>Square</b></td><td><b>Round</b></td></tr>
+  <tr><td class="k">Hole size</td><td><b>10 × 10 mm</b> (Kappes, Dringenberg); 9.2 × 9.2 (Bott, kaiserkraft); 9 × 9 (Treston). Hooks sold as fitting 8 × 8 to 10 × 10.</td>
+      <td><b>1/4 in</b> (6.4 mm nominal, ~9/32 in / 7.1 mm actual) in 1/4 in board; <b>3/16 in</b> (4.8 mm) in 1/8 in board</td></tr>
+  <tr><td class="k">Pitch</td><td><b>38 mm</b> both ways (Bott: 38.1 mm = 1.5 in). Gap between holes 28 mm.</td><td><b>1 in (25.4 mm)</b> both ways</td></tr>
+  <tr><td class="k">Board</td><td>Powder-coated steel, 1.0–1.25 mm, folded edges. Makers: Kappes, Dringenberg, Güde, Bott, Treston, SAM, Hoffmann</td><td>Hardboard 1/8 or 1/4 in; steel (Wall Control 20 ga). Makers: DPI, Alexandria Moulding, Wall Control</td></tr>
+  <tr><td class="k">Panel sizes</td><td>Kappes 450 high × 500/1000/1500/2000; Bott 457 × 495 / 991; eurokraft 457 high</td><td>2 × 4 ft, 4 × 8 ft; Wall Control 16 × 32 in</td></tr>
+</table>
+
+<h3>Actual-size gauges: print at 100 %, hold against your board, buy hooks for that grid only (no EU↔US adapters exist)</h3>
+<div class="gauges">
+  <figure>
+    <svg width="96mm" height="21mm" viewBox="0 0 96 21">
+      <rect class="board-eu" x="0" y="0" width="96" height="21" rx="1"/>
+      <g transform="translate(5,3)">
+        <rect class="hole" x="0" y="0" width="10" height="10"/><rect class="hole" x="38" y="0" width="10" height="10"/><rect class="hole" x="76" y="0" width="10" height="10"/>
+        <path class="dim" d="M5 14 H43 M5 12.5 V15.5 M43 12.5 V15.5"/><text class="dt" x="14" y="17.5">38 mm pitch</text>
+        <text class="dt" x="50" y="17.5">holes 10 × 10 mm</text>
+      </g>
+    </svg>
+    <figcaption><b class="eu">European</b>: square 10 mm, 38 mm both ways</figcaption>
+  </figure>
+  <figure>
+    <svg width="66mm" height="21mm" viewBox="0 0 66 21">
+      <rect class="board-us" x="0" y="0" width="66" height="21" rx="1"/>
+      <g transform="translate(7.6,7)">
+        <circle class="hole" cx="0" cy="0" r="3.56"/><circle class="hole" cx="25.4" cy="0" r="3.56"/><circle class="hole" cx="50.8" cy="0" r="3.56"/>
+        <path class="dim" d="M0 6 H25.4 M0 4.5 V7.5 M25.4 4.5 V7.5"/><text class="dt" x="1" y="11.5">1 in = 25.4 mm</text>
+        <text class="dt" x="27" y="11.5">ø 9/32 in (7.1 mm)</text>
+      </g>
+    </svg>
+    <figcaption><b class="us">US</b>: round 1/4 in, 1 in both ways</figcaption>
+  </figure>
+</div>
+
+<h2>2 · Standard accessories and how they mount</h2>
+<p class="note" style="margin:0 0 1mm"><span class="c">✓</span> confirmed on a maker/retailer page &nbsp; <span class="i">~</span> inferred, not documented by a maker</p>
+<table class="acc">
+  <tr><th class="eu" style="width:50%">European 38 mm panel</th><th class="us">US 1 in pegboard</th></tr>
+  <tr><td>
+    <ul>
+      <li><b>Mount:</b> every accessory sits on a stamped <b>base plate</b>: single <b>20 × 60 mm</b>, double <b>60 × 60 mm</b>. <span class="c">✓</span> Its tabs hook down into the square holes and hang by their own weight; the plate spans two rows so it can't tip. <span class="i">~</span></li>
+      <li><b>Lock:</b> <b>retaining clips</b> (<i>Halteclips</i>) supplied with accessories so a hook doesn't lift out when a tool is pulled. <span class="c">✓</span> Kappes clamps lock by form-fit once hung. <span class="i">~</span></li>
+      <li><b>Hooks:</b> wire <b>ø 6 mm</b>, lengths <b>50 / 75 / 100 / 150 mm</b>; double hooks 28 mm apart. Holding pins ø 4 mm, 25–100 mm. <span class="c">✓</span></li>
+      <li><b>Holders on the same plates:</b> tool clamp, round holder ø 60/80, U-holder, pliers, spanner, saw, shelf, A4 file module, paper-roll holder. <span class="c">✓</span></li>
+      <li><b>Bins:</b> holder for small parts bins (<i>Sichtlagerkästen</i>) <span class="c">✓</span>; Bott sells a perfo-to-louvre adapter and bin rail for its own panels. <span class="c">✓</span></li>
+      <li><b>Monitors:</b> Treston VESA 75/100 holders clip into the panel. <span class="c">✓</span></li>
+    </ul>
+    <p class="note">Hooks generally cross brands within 9–10 mm / 38 mm; check 37 mm (Hoffmann) and 9.2 / 38.1 mm over long panels.</p>
+  </td><td>
+    <ul>
+      <li><b>Mount:</b> bent wire. The top leg goes through a hole and turns down behind the board; the lower tail or tab bears on the board or a second hole 1 in below so the hook doesn't rotate out. <span class="c">✓</span> (back arm / back tab) <span class="i">~</span> (exact geometry)</li>
+      <li><b>Types:</b> straight/I peg, <b>J hook</b>, angled <b>L hook</b>, double hook, ring/tool holders, shelf brackets, bin hangers. <span class="c">✓</span></li>
+      <li><b>Wire must match the board:</b> ~0.10–0.12 in for 1/8 in board, ~0.20–0.24 in for 1/4 in board. A thin hook in a 1/4 in hole wobbles and falls out. <span class="c">✓</span></li>
+      <li><b>Lock:</b> plain hooks have none; add plastic peg locks or clips. <span class="i">~</span> <b>Triton DuraHook</b>: tab in one hole plus a <b>lock screw</b> through a second. <span class="c">✓</span></li>
+      <li><b>Wall Control</b> steel: own slotted hooks (two-motion engage, stabilising tabs); its round holes also take standard 1/4 in pegs. <span class="c">✓</span></li>
+      <li><b>Bins:</b> Wall Control bin hanger + own bins; Triton LocBin bins hang on pegboard. <span class="c">✓</span></li>
+    </ul>
+  </td></tr>
+</table>
+
+<footer><span>Warehouse Apartment · Pegboard standards</span><span>Sources: Dringenberg, Kappes, Bott, Treston, Wall Control, Triton · 2026-12-18</span></footer>
+</body></html>
