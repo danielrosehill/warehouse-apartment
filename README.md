@@ -184,7 +184,7 @@ A typeset, printable edition is generated from the same markdown via
 [Typst](https://typst.app/): **[`pdf/warehouse-apartment.en.pdf`](pdf/warehouse-apartment.en.pdf)**
 (rebuild with `pdf/build.sh`). Photos are embedded throughout.
 
-One-page A4 reference sheets (pegboard standards, Eurobox sizes, Huliot WORK bins) are in [`printouts/`](printouts/).
+One-page A4 reference sheets (Eurobox sizes, Euro pallets, shelving, picking bins, tilt-forward bins, parts drawers, zip-lock bags, pegboard) are in [`printouts/`](printouts/), or [all in one PDF](printouts/reference-printables.pdf).
 
 ## Status
 

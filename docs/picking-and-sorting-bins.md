@@ -41,6 +41,20 @@ and hardware.
 
 *Labelled bins keep small hardware — screws, anchors, cable clips — sorted and grab-accessible.*
 
+### Tilt-forward bins
+
+Clear bins in a 60 cm wide frame; each tips forward to open. Sold in Israel as **רב תא**, from 2 to 9 across. Sizes and
+uses are on the [tilt-bin sheet](../printouts/tilt-bins.pdf); drawer cabinets are on the
+[parts-drawer sheet](../printouts/wall-parts-drawers.pdf).
+
+![Annotated tilt-forward bins in a clinic treatment room](figures/tilt-bins-in-use.jpg)
+
+*A clinic treatment room: small bins for medicines on top, deeper bins for bulky packs below.*
+
+![Annotated picking bins in a hospital ward cupboard](figures/picking-bins-in-use.jpg)
+
+*Open picking bins in a ward cupboard: one item per bin, labelled on the bin and on the shelf.*
+
 ## Where to hang them
 
 Picking bins have a hooked lip moulded into the back, made to hang on a **louvred
