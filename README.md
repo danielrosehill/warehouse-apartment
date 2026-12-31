@@ -70,7 +70,8 @@ against the shelving.
 
 | Doc | Covers |
 |-----|--------|
-| [**Attached-Lid Containers (ACLs)**](docs/attached-lid-containers.md) | The moving-specific box: hinged lids, seals, nesting empties, the trash-cart second life |
+| [**Attached-Lid Containers (ACLs)**](docs/attached-lid-containers.md) | The moving-specific box: hinged lids, seals, nesting empties, the trash-cart second life, other home uses |
+| [**Folding Crates vs Rigid Boxes**](docs/folding-crates.md) | Durability, load ratings, price, and which to use for what |
 | [**Picking & Sorting Bins**](docs/picking-and-sorting-bins.md) | Fast-access containers for the unboxing phase |
 | [**Gastronorm**](docs/gastronorm.md) | The same standards logic applied to the kitchen |
 | [**Consumables & Inserts**](docs/consumables-and-inserts.md) | Turning boxes into a restockable pantry system |

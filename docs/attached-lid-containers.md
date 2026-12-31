@@ -82,6 +82,28 @@ throw packaging straight in, wheel it to the bins, and empty it. See
 
 When the next move comes, take the liner out and it goes back to being a moving box.
 
+If the box is needed for storage, a [folding crate](folding-crates.md) can take over
+hauling cardboard and tied bags for much less money.
+
+## Other home uses
+
+- **Bringing in groceries.** We use ours for this. Load the bags into the box at the
+  car and make one trip instead of several. Closed lids also let you stack a second
+  box on top.
+- **Two boxes on one platform trolley.** Our trolley carries two: one for storage, one
+  for the rubbish haul. Label them so they don't get swapped, and check the trolley's
+  load rating with both boxes full.
+
+More ideas that suit the format (suggestions, not things we have tested):
+
+- **Balcony or storeroom storage**, where an attached lid keeps dust off. The lid is
+  not a watertight seal.
+- **Seasonal things**: bedding, coats, heaters, holiday items.
+- **Car boot box** for tools, picnic gear or shopping.
+- **Returns and donations**: fill it by the door, take it out when full.
+- **Grab-and-go kit** for emergencies, with a cable tie through the hasp so you can see
+  that nobody has raided it.
+
 ## Sizes
 
 The Euro-footprint ACL range runs in heights, all on 600 × 400 mm. Israeli supplier

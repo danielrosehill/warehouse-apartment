@@ -25,7 +25,8 @@ Back to the [project overview](../README.md) · [PDF edition](../pdf/warehouse-a
 
 | Doc | Covers |
 |-----|--------|
-| [Attached-Lid Containers (ACLs)](attached-lid-containers.md) | The moving-specific box: hinged lids, seals, nesting empties, the trash-cart second life |
+| [Attached-Lid Containers (ACLs)](attached-lid-containers.md) | The moving-specific box: hinged lids, seals, nesting empties, the trash-cart second life, other home uses |
+| [Folding Crates vs Rigid Boxes](folding-crates.md) | Durability, load ratings, price, and which to use for what |
 | [Picking & Sorting Bins](picking-and-sorting-bins.md) | Fast-access containers for the unboxing phase |
 | [Gastronorm](gastronorm.md) | The same standards logic applied to the kitchen |
 | [Consumables & Inserts](consumables-and-inserts.md) | Turning boxes into a restockable pantry system |

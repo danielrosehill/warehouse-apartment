@@ -58,6 +58,7 @@ future move cheaper (the "boxes" already exist, already packed).
 
 - [← Contents](README.md)
 - [Attached-Lid Containers (ACLs)](attached-lid-containers.md)
+- [Folding Crates vs Rigid Boxes](folding-crates.md)
 - [Industrial Shelving](industrial-shelving.md)
 - [Consumables & Inserts](consumables-and-inserts.md)
 - [Picking & Sorting Bins](picking-and-sorting-bins.md)

@@ -34,6 +34,7 @@ case "$LANG_CODE" in
       docs/the-why.md
       docs/euroboxes.md
       docs/attached-lid-containers.md
+      docs/folding-crates.md
       docs/cost-of-ownership.md
       docs/picking-and-sorting-bins.md
       docs/industrial-shelving.md
