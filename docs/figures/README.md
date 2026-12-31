@@ -42,7 +42,7 @@ are captioned as such in the docs:
 
 | Figure | What it is |
 |--------|-----------|
-| `acl-nested-and-closed.jpg` | Catalogue-style product shot of attached-lid containers, nested and closed — used because the nesting behaviour is the whole point and our own ACL has never been photographed that way |
+| `acl-nested-and-closed.jpg` | Catalogue-style product shot of attached-lid containers, nested and closed — used because the nesting behaviour is the whole point (our own nested stack is `attached-lid-containers-nested.jpg`) |
 | `alc-6441-model.jpg` | Render of our own GLB from [Modular-Storage-3D-Models](https://github.com/danielrosehill/Modular-Storage-3D-Models) |
 | `composite-*.jpg` | Generated — see above |
 

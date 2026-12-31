@@ -21,6 +21,10 @@ you ever source from Alibaba.
 lids open — the tapered shell is what allows it. **Right:** closed and stackable, the
 two hinged lid halves meeting on the centre line with the hasp tabs at the front edge.*
 
+![A tall column of nested blue attached-lid containers on a yellow platform trolley](figures/attached-lid-containers-nested.jpg)
+
+*My own empties, nested on one platform trolley in the car park.*
+
 ## What's different about them
 
 | Feature | What it does |

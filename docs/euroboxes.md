@@ -42,6 +42,10 @@ lost, nests when empty. It's the box to *move* in rather than store in. See
 
 *Locking lids clip on and stay on; every box carries an inventory label (see [Where's My Box](wheres-my-box.md)).*
 
+![Shelves of blue Euroboxes hand-labelled Tools, Small parts, Hardware](figures/euroboxes-tools-hardware.jpg)
+
+*On the shelf: contents and storage number written large on the side that faces out.*
+
 ## Why they beat cardboard: double duty
 
 Bought **before** the move, so they serve twice:

@@ -41,10 +41,12 @@ for sharing photos of the system:
   correction (up to ~30% recoverable at the highest level), so small, blurry, or
   partly-obscured codes can still decode. "Barely visible" is **not** safe. Even
   light blur can sometimes be reversed.
-- **Redact with solid opaque fill**, not blur, over the whole code.
-- A batch redaction tool for exactly this is in [`../tools/`](../tools/) — it detects
-  QR codes and paints solid boxes over them (and strips EXIF, which can leak GPS
-  location).
+- **A light blur is not enough.** Either cover the whole code with a solid fill, or destroy the pattern and then prove it:
+  scan the finished file again and check that nothing decodes.
+- [QR Redaction Pipeline](https://github.com/danielrosehill/QR-Redaction-Pipeline) does the second. It reduces each code to about five cells across, blends the patch into
+  the photo and re-scans the saved file. The December 2026 photos in [`../photos/`](../photos/) went through it.
+- The older solid-fill script is still in [`../tools/`](../tools/). It does not re-check its output.
+- Both strip GPS and other metadata.
 
 ## Related
 

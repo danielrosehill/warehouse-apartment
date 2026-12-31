@@ -137,6 +137,7 @@ Source: [`danielrosehill/storage-container-calculator`](https://github.com/danie
 
 | Tool | What it does |
 |------|--------------|
+| [QR Redaction Pipeline](https://github.com/danielrosehill/QR-Redaction-Pipeline) (own repo) | Blurs QR codes and barcodes in a batch of photos, then re-scans to prove none still reads |
 | [`tools/redact_qr.py`](tools/redact_qr.py) | Batch-covers inventory QR codes and strips EXIF before photos go public |
 | [`tools/make_composites.sh`](tools/make_composites.sh) | Rebuilds the composite figures used on this page |
 | [`pdf/build.sh`](pdf/build.sh) | Typesets the docs into the PDF edition via pandoc + Typst |
@@ -145,7 +146,7 @@ Source: [`danielrosehill/storage-container-calculator`](https://github.com/danie
 
 ## Photos
 
-Photos of the real system — redacted (inventory QR codes covered) and
+Photos of the real system — redacted (inventory QR codes covered or blurred beyond reading) and
 metadata-stripped — live in [`photos/`](photos/), organized by theme.
 
 **The storage system**
@@ -164,6 +165,14 @@ metadata-stripped — live in [`photos/`](photos/), organized by theme.
 
 ![Open-front picking bins and labelled wall hardware bins](docs/figures/composite-picking-bins.jpg)
 
+**Parts drawers**
+
+![Two wall-mounted cabinets of small labelled drawers, and drawers of screws, nuts and anchors](docs/figures/composite-parts-drawers.jpg)
+
+**Household consumables**
+
+![Labelled bins under a sink, above a dryer, and for kitchen paper and laundry supplies](docs/figures/composite-consumables.jpg)
+
 **Sourcing**
 
 ![The supplier yard, stacked pallet-high with Euro crates](docs/figures/composite-sourcing.jpg)
@@ -173,6 +182,8 @@ metadata-stripped — live in [`photos/`](photos/), organized by theme.
 | [`photos/sourcing/`](photos/sourcing/) | The box supplier's yard, the shelving supplier's warehouse, pallet deliveries |
 | [`photos/storage-system/`](photos/storage-system/) | The storage wall, labelled Euroboxes, shelving, consumables |
 | [`photos/picking-bins/`](photos/picking-bins/) | Open-front picking bins and wall hardware bins |
+| [`photos/parts-drawers/`](photos/parts-drawers/) | Wall cabinets of small drawers, and single drawers open |
+| [`photos/consumables/`](photos/consumables/) | Kitchen paper, cleaning, laundry and snacks in bins |
 | [`photos/moving-equipment/`](photos/moving-equipment/) | Hand trucks, dollies, carts, labelling tools |
 | [`photos/moving-day/`](photos/moving-day/) | Palletized/strapped loads, car loads, the lift |
 | [`photos/extras/`](photos/extras/) | Odds and ends |

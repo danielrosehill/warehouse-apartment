@@ -2,13 +2,15 @@
 
 Photos of the system — sourcing, the storage wall, picking bins, moving equipment,
 and moving day — organized by theme. **Redacted and metadata-stripped:** inventory
-QR codes (which resolve to a private host) are covered, and EXIF/GPS is removed.
+QR codes (which resolve to a private host) are covered or blurred beyond reading, and EXIF/GPS is removed.
 
 | Folder | What's in it |
 |--------|--------------|
 | [`sourcing/`](sourcing/) | The box supplier's yard, the shelving supplier's warehouse, pallet deliveries |
-| [`storage-system/`](storage-system/) | The storage wall, labelled Euroboxes, shelving, bin contents, consumables |
+| [`storage-system/`](storage-system/) | The storage wall, labelled Euroboxes, attached-lid containers, shelving, bin contents |
 | [`picking-bins/`](picking-bins/) | Open-front picking bins and wall hardware bins |
+| [`parts-drawers/`](parts-drawers/) | Wall cabinets of 64 small drawers, and single drawers open |
+| [`consumables/`](consumables/) | Kitchen paper, cleaning, laundry and snacks in bins |
 | [`moving-equipment/`](moving-equipment/) | Hand trucks, dollies, carts, labelling tools |
 | [`moving-day/`](moving-day/) | Palletized/strapped loads, car loads, the lift |
 | [`extras/`](extras/) | Odds and ends |
@@ -22,15 +24,14 @@ generated `composite-*.jpg` strips used on the README — see
 ## Adding new photos
 
 1. Put originals in `photos/raw/` (git-ignored — never commit unredacted photos).
-2. Run the redactor:
+2. Run the [QR Redaction Pipeline](https://github.com/danielrosehill/QR-Redaction-Pipeline). It blurs every code, re-scans the saved files and drops metadata:
    ```bash
-   python tools/redact_qr.py photos/raw photos/redacted
+   modal run ../QR-Redaction-Pipeline/scripts/redact_modal.py --indir photos/raw --outdir photos/redacted   # path to your clone
    ```
-3. **Manually check** `photos/redacted/` — confirm every QR code is covered (the tool
-   warns on images where it found none).
+3. **Check `photos/redacted/` by eye.** A code no detector noticed is not caught.
 4. Strip metadata as a backstop: `exiftool -all= -overwrite_original -r photos/redacted`.
 5. File the result into the theme folder above with a descriptive name; commit only
-   redacted images. The redactor also strips EXIF (incl. GPS) on re-encode. See
+   redacted images. An older solid-fill script is in
    [`../tools/`](../tools/).
 
 ## Filing out of the inbox

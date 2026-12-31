@@ -83,6 +83,20 @@ composite composite-picking-bins 3 520 390 \
   photos/picking-bins/wall-tilt-bins-screws.webp \
   photos/picking-bins/wall-tilt-bins-over-bookshelf.webp
 
+# Parts drawers: the cabinets, then what a single drawer looks like.
+composite composite-parts-drawers 4 375 500 \
+  photos/parts-drawers/parts-cabinets-wall-mounted.webp \
+  photos/parts-drawers/drawer-machine-screws.webp \
+  photos/parts-drawers/drawer-m4-nuts.webp \
+  photos/parts-drawers/drawer-heavy-duty-anchors.webp
+
+# Household consumables in open bins.
+composite composite-consumables 4 375 500 \
+  photos/consumables/arkaliot-under-sink.webp \
+  photos/consumables/arkaliot-above-dryer.webp \
+  photos/consumables/arkalit-kitchen-paper.webp \
+  photos/consumables/arkalit-laundry-supplies.webp
+
 # Sourcing: the supplier yard and what arrives at the kerb.
 composite composite-sourcing 3 520 390 \
   photos/sourcing/supplier-yard-crate-stacks-01.webp \

@@ -1,5 +1,8 @@
 # tools/
 
+> For new photos use the [QR Redaction Pipeline](https://github.com/danielrosehill/QR-Redaction-Pipeline). It finds smaller codes and re-scans every saved file. The script
+> below is the earlier version, kept for solid-fill redaction on your own machine.
+
 ## `redact_qr.py` — batch QR-code redaction
 
 Detects QR codes in photos and paints a **solid opaque box** over each one, so photos

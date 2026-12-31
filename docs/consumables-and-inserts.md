@@ -23,6 +23,21 @@ bulk without the bulk becoming clutter.
 
 *Bulk consumables on-grid: levels visible at a glance, restockable without the bulk becoming clutter.*
 
+## Open bins for the fast movers
+
+Large arkaliot (No. 1 size) hold what gets used every week, close to where it is used. An open front shows at a glance
+when something is running low.
+
+![Labelled blue bins under a sink: cleaning products, wipes, dishwasher tablets, gloves](figures/arkaliot-under-sink.jpg)
+
+*Under the sink: cleaning products, wipes, dishwasher tablets, gloves.*
+
+![A blue bin labelled Kitchen paper](figures/arkalit-kitchen-paper.jpg)
+
+*Kitchen paper, with the bin type written on the label so a replacement is easy to match.*
+
+More in [`../photos/consumables/`](../photos/consumables/).
+
 ## The key: inserts
 
 A bare box is a good box but a mediocre organizer. Inserts/dividers make consumables
@@ -39,9 +54,11 @@ staying on-grid. Cuttable foam/board covers the rest.
 ## To do
 
 - [ ] Identify ready-made insert systems for 600×400 and 400×300 footprints.
+- [ ] Dried consumables: not explored yet. Work out which containers or inserts suit them on the 600×400 grid.
 - [ ] Work out a cuttable-insert approach for odd consumables.
 - [ ] Document a starter "pantry wall" layout once built.
-- [ ] Photograph it (see [`../photos/`](../photos/)).
+- [x] Photograph the bins in use (see [`../photos/consumables/`](../photos/consumables/)).
+- [ ] Photograph the inserts once there are some.
 
 ## Related
 

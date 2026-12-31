@@ -32,6 +32,21 @@ Euroboxes** in the same role.
 
 *Open-front "louvre" bin — the opening faces you, no lid to lift.*
 
+### Arkaliot in use
+
+In Israel these bins are sold as **ארקליות** (*arkaliot*, singular *arkalit*). Mine carry the job in paint marker on the
+lip, so it reads from across the room, and the storage number underneath.
+
+![Two rows of blue bins hand-labelled Sockets, Drill accs, Dremel, Allen key, Straps, Chisels](figures/arkaliot-hand-labelled-tools.jpg)
+
+*One tool family per bin, stacked two high in a steel cabinet.*
+
+![A steel service cart with blue bins on top and more inside](figures/service-cart-open.jpg)
+
+*A wheeled cabinet as a work-in-progress station: Inbound, Outbound, Repairs, Cross sort and Restock on top, supplies inside.*
+
+More in [`../photos/picking-bins/`](../photos/picking-bins/).
+
 ## Sorting bins
 
 Same ecosystem, aimed at organizing: many small compartments for separating parts
@@ -54,6 +69,22 @@ uses are on the [tilt-bin sheet](../printouts/tilt-bins.pdf); drawer cabinets ar
 ![Annotated picking bins in a hospital ward cupboard](figures/picking-bins-in-use.jpg)
 
 *Open picking bins in a ward cupboard: one item per bin, labelled on the bin and on the shelf.*
+
+### Parts drawers
+
+One step smaller than a bin: a wall cabinet of 64 small drawers, for hardware bought by the handful. I run two, one for
+basics and one for AV and more fasteners. Every drawer has its own storage number, so the inventory can point to a single
+drawer, and coloured dots group the families.
+
+![A yellow-framed cabinet of labelled small drawers with coloured dots](figures/parts-cabinet-colour-dots.jpg)
+
+*Screws, washers, nuts and anchors by type and size, with a coloured dot per family.*
+
+![An open clear drawer of M4 nuts](figures/drawer-m4-nuts.jpg)
+
+*One size per drawer. The label carries the drawer number, the storage number and the contents.*
+
+More in [`../photos/parts-drawers/`](../photos/parts-drawers/).
 
 ## Where to hang them
 
