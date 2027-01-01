@@ -51,6 +51,7 @@ case "$LANG_CODE" in
       docs/sop-apartment-move.md
       docs/sop-split-and-storage.md
       docs/sop-system-setup.md
+      docs/reference-sheets.md      # keep last: the playbook edition appends the sheets after it
     )
     ;;
   he)

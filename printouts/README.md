@@ -14,25 +14,24 @@ Single-sided A4 sheets to print and pin up next to the storage they describe. Ea
 | Wall parts drawers | [`wall-parts-drawers.pdf`](wall-parts-drawers.pdf) | [`src/wall-parts-drawers.html`](src/wall-parts-drawers.html) | Drawer sizes, common layouts from 16 to 64 drawers, uses, mounting |
 | Bins in use | [`bins-in-use.pdf`](bins-in-use.pdf) | [`src/bins-in-use.html`](src/bins-in-use.html) | Annotated photos: clinic, hospital ward, home |
 | Zip-lock bags | [`zip-bag-sizes.pdf`](zip-bag-sizes.pdf) | [`src/zip-bag-sizes.html`](src/zip-bag-sizes.html) | What each bag size holds and the thickness to buy |
+| US industrial totes | [`us-tote-sizes.pdf`](us-tote-sizes.pdf) | [`src/us-tote-sizes.html`](src/us-tote-sizes.html) | Attached-lid, straight-wall and nest-and-stack footprints, ratings, pallet fit |
+| US vs Euro sizes | [`us-vs-euro-sizes.pdf`](us-vs-euro-sizes.pdf) | [`src/us-vs-euro-sizes.html`](src/us-vs-euro-sizes.html) | One chart: pallets, boxes, shelving, and what crosses over |
+| Parts bins | [`parts-bin-sizes.pdf`](parts-bin-sizes.pdf) | [`src/parts-bin-sizes.html`](src/parts-bin-sizes.html) | AkroBins, SSI Schäfer LF, sizes 1 to 5, nearest matches |
+| Standard shelving sizes | [`shelving-standard-sizes.pdf`](shelving-standard-sizes.pdf) | [`src/shelving-standard-sizes.html`](src/shelving-standard-sizes.html) | US and European depths, widths, heights, pallet racking, standards |
+| Shelf load ratings | [`shelf-load-ratings.pdf`](shelf-load-ratings.pdf) | [`src/shelf-load-ratings.html`](src/shelf-load-ratings.html) | Typical ratings, span effect, reading the plate, anchoring ratios |
+| Trolleys and dollies | [`trolleys-and-dollies.pdf`](trolleys-and-dollies.pdf) | [`src/trolleys-and-dollies.html`](src/trolleys-and-dollies.html) | 22 types with size, rating and use |
+| Castors and wheels | [`castors-and-wheels.pdf`](castors-and-wheels.pdf) | [`src/castors-and-wheels.html`](src/castors-and-wheels.html) | Sizing rule, load by diameter, floors, layout |
+| Lifting, pushing, pulling | [`manual-handling-limits.pdf`](manual-handling-limits.pdf) | [`src/manual-handling-limits.html`](src/manual-handling-limits.html) | HSE, NIOSH and ISO guide figures |
+| Straps and handling marks | [`straps-and-handling-marks.pdf`](straps-and-handling-marks.pdf) | [`src/straps-and-handling-marks.html`](src/straps-and-handling-marks.html) | LC, STF, WLL; ISO 780 marks; equipment standards |
 
-**All sheets in one file:** [`reference-printables.pdf`](reference-printables.pdf). Rebuild it whenever a sheet changes:
-
-```bash
-cd printouts
-pdfunite eurobox-sizes.pdf euro-pallet-fit.pdf shelving-sizes.pdf huliot-work-bins.pdf tilt-bins.pdf \
-  wall-parts-drawers.pdf bins-in-use.pdf zip-bag-sizes.pdf pegboard-dimensions.pdf pegboard-standards.pdf \
-  reference-printables.pdf
-```
+**All sheets in one file:** [`reference-printables.pdf`](reference-printables.pdf). It and the full playbook are built on GitHub Actions; the order is set in [`../pdf/build-playbook.sh`](../pdf/build-playbook.sh). See the repo skill [`update-playbook`](../.claude/skills/update-playbook/SKILL.md).
 
 ## Rendering
 
 The sheets are plain HTML + `src/common.css`, printed to PDF with headless Chrome (a page render, not a build):
 
 ```bash
-cd printouts
-google-chrome --headless=new --no-pdf-header-footer \
-  --print-to-pdf=eurobox-sizes.pdf "file://$PWD/src/eurobox-sizes.html"
-pdfinfo eurobox-sizes.pdf | grep Pages   # must say 1
+printouts/render.sh eurobox-sizes      # named sheets; no name = all. Fails if a sheet is not one page
 ```
 
 The gauges on the pegboard sheet are drawn in real millimetres. Print at 100 % ("actual size"), not "fit to page", or they won't match a board.
@@ -44,3 +43,4 @@ The gauges on the pegboard sheet are drawn in real millimetres. Print at 100 % (
 - The Huliot sheet was made on 2026-12-15 from the maker's listed dimensions and copied here unchanged.
 - Sheets added 2026-12-19. **Confirmed on seller or maker pages:** Huliot רב תא dimensions ([metav](https://www.metav.co.il/), [aspaka](https://www.aspaka.co.il/), [lev-hamisrad](https://www.lev-hamisrad.co.il/); lev-hamisrad swaps the "unit" and "bin" rows), Akro-Mils cabinets and drawers ([data sheet](https://akro-mils.com/wp-content/uploads/dlm_uploads/2024/12/Plastic-Cabinets-SS-industrial.pdf)), EPAL 1 pallet ([EPAL](https://www.epal-pallets.org/eu-en/load-carriers/epal-euro-pallet)). **Estimate, not measured:** tilt-bin keyholes 3 cm in from each end (54 cm apart); no maker page gives it. **Arithmetic:** boxes per pallet and stack heights. **Judgement:** all suggested uses and bag thicknesses (the 0.2 mm default is from the owner's experience).
 - The photos in "Bins in use" are cropped so no place, person or code shows, and carry no metadata.
+- Nine sheets added 2027-01-01 (US totes to straps). Sources, and what is unconfirmed, are in [`docs/reference-sheets.md`](../docs/reference-sheets.md).

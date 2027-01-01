@@ -84,6 +84,10 @@ the cost-conservative stand-in for a proper cleaning trolley. During unboxing yo
 throw packaging straight in, wheel it to the bins, and empty it. See
 [Moving Equipment](moving-equipment.md).
 
+![An attached-lid container of cardboard parked by the rubbish chute](figures/cardboard-container-at-chute.jpg)
+
+*The use we get most from: hauling torn-up cardboard to the chute, no liner needed.*
+
 When the next move comes, take the liner out and it goes back to being a moving box.
 
 If the box is needed for storage, a [folding crate](folding-crates.md) can take over

@@ -58,6 +58,9 @@ footprints** per layer (1200/600 × 800/400 = 2 × 2). No wasted space. Verify t
 arithmetic for your own footprints before buying — clean division is the whole
 value of the system.
 
+For US totes and a side-by-side chart of both systems, see
+[US and Euro sizes compared](../printouts/us-vs-euro-sizes.pdf).
+
 ## Shelving depth (the quiet standard)
 
 Here's one almost nobody outside the trade knows: **industrial shelving is

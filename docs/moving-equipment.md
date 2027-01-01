@@ -27,13 +27,31 @@ Cost-conservative stand-in for a cleaning trolley:
 - Big **ACL box (60 × 40 × 41 cm)** on the **platform trolley** → rolling trash can.
   Bin liner over the rim, hinged lid closed on top of it. See
   [Attached-Lid Containers](attached-lid-containers.md).
+- **Cardboard run:** tear boxes down into the ACL as they are emptied, wheel it to the
+  building's rubbish chute, and feed the pieces in. The box holds a loose, awkward pile
+  that would otherwise take several armfuls.
 - During unboxing: throw packaging/junk straight in, wheel it, empty it.
 - Between moves that's all it does — pull the liner and it's a moving box again.
 - Wishlist: dedicated **cleaning trolley / bin on wheels** to replace it.
 
+![An attached-lid container marked TRASH, filled with torn-up cardboard](figures/cardboard-in-attached-lid-container.jpg)
+
+*Torn-up cardboard going straight into an ACL marked TRASH.*
+
+![The same container of cardboard in front of an open rubbish chute](figures/cardboard-container-chute-open.jpg)
+
+*At the chute. Tear pieces smaller than the flap before you leave the flat.*
+
 ![A three-tier utility cart loaded with bins](figures/utility-cart.jpg)
 
 *An improvised rolling cart for the unboxing phase — junk in, wheel it, empty it.*
+
+## Sizes and ratings
+
+What each trolley, dolly and truck is called, its usual size and its usual rating are on
+one A4 sheet, [Trolleys and dollies](../printouts/trolleys-and-dollies.pdf). Choosing
+replacement wheels: [Castors and wheels](../printouts/castors-and-wheels.pdf). Sources for
+both are in [Reference Sheets](reference-sheets.md).
 
 ## Why it matters
 

@@ -103,6 +103,9 @@ it — moving a beam is a five-minute job, but only if the shelf above is empty.
 
 ## Load
 
+Typical ratings by type, how width and shelf spacing change them, and how to read the plate
+are on the [Shelf load ratings](../printouts/shelf-load-ratings.pdf) sheet.
+
 Read the label on the specific unit; ratings vary widely by duty class and are quoted
 as **UDL — uniformly distributed load** per shelf, which is a different (and much
 kinder) number than a point load. Two things that matter more than the sticker in a

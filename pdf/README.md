@@ -6,6 +6,11 @@ The polished, printable version of the manual, **generated from the markdown** i
 - **English:** [`warehouse-apartment.en.pdf`](warehouse-apartment.en.pdf)
 - **Hebrew:** planned (`warehouse-apartment.he.pdf`)
 
+- **Playbook:** [`warehouse-playbook.pdf`](warehouse-playbook.pdf), the manual plus every A4 sheet in one file
+
+Update both with the GitHub Actions workflow **Build playbook** (`gh workflow run playbook.yml`); the repo skill
+`update-playbook` covers the whole job. `build.sh` below is what the workflow runs.
+
 ## Rebuild
 
 ```bash

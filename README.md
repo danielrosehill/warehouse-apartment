@@ -13,7 +13,7 @@ permalink: /
 Euro pallets, boltless racking, picking bins, dollies — instead of consumer storage
 products.
 
-[**Read the manual**](#the-manual) · [**Eurobox calculator**](https://danielrosehill.github.io/storage-container-calculator/) · [**PDF edition**](pdf/warehouse-apartment.en.pdf) · [**A4 printouts**](printouts/) · [**Photos**](photos/)
+[**Read the manual**](#the-manual) · [**Eurobox calculator**](https://danielrosehill.github.io/storage-container-calculator/) · [**PDF edition**](pdf/warehouse-apartment.en.pdf) · [**Full playbook PDF**](pdf/warehouse-playbook.pdf) · [**A4 printouts**](printouts/) · [**Photos**](photos/)
 
 </div>
 
@@ -83,6 +83,7 @@ against the shelving.
 | [**Industrial Shelving**](docs/industrial-shelving.md) | Depth, beam length, boltless keyhole racking, decking, load, using the side face |
 | [**Backing Systems**](docs/backing-systems.md) | Pegboard grids (EU 38 mm square-hole vs US 1 in), louvred panels, slatwall, strut, rails |
 | [**Moving Equipment**](docs/moving-equipment.md) | Dollies, ratchet straps, improvised rolling cart |
+| [**Reference Sheets**](docs/reference-sheets.md) | The A4 sheets: US and Euro sizes, parts bins, shelf ratings, trolleys, castors, lifting limits, with sources |
 | [**Pallets, Elevators & Biomechanics**](docs/pallets-elevators-biomechanics.md) | Why palletizing is non-linear; why elevator depth dominates a move |
 | [**Where's My Box**](docs/wheres-my-box.md) | The QR-code inventory layer |
 
@@ -196,7 +197,7 @@ A typeset, printable edition is generated from the same markdown via
 [Typst](https://typst.app/): **[`pdf/warehouse-apartment.en.pdf`](pdf/warehouse-apartment.en.pdf)**
 (rebuild with `pdf/build.sh`). Photos are embedded throughout.
 
-One-page A4 reference sheets (Eurobox sizes, Euro pallets, shelving, picking bins, tilt-forward bins, parts drawers, zip-lock bags, pegboard) are in [`printouts/`](printouts/), or [all in one PDF](printouts/reference-printables.pdf).
+One-page A4 reference sheets (Eurobox sizes, US totes, US vs Euro, Euro pallets, shelving sizes and load ratings, trolleys, castors, lifting limits, straps, parts bins, picking bins, tilt-forward bins, parts drawers, zip-lock bags, pegboard) are in [`printouts/`](printouts/), or [all in one PDF](printouts/reference-printables.pdf).
 
 ## Status
 

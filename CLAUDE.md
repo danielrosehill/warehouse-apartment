@@ -9,6 +9,10 @@ Public field manual: a home storage and moving system built on industrial logist
 - Consumer storage may appear only as the contrast case the system replaces (e.g. the cost-of-ownership comparison), not as a component.
 - Say where an ecosystem falls short (e.g. hooks not crossing brands), but frame it against consumer storage's lack of any compatibility promise.
 
+## Updating the playbook
+
+"Update the playbook" or "rebuild the PDF" means the skill `.claude/skills/update-playbook/SKILL.md`. PDFs are built by the `playbook.yml` workflow, not on the laptop; only single A4 sheets are rendered locally (`printouts/render.sh`).
+
 ## Research conventions
 
 - Mark facts confirmed (maker or retailer page seen) vs uncertain/inferred; cite source URLs in the chapter's Sources section.

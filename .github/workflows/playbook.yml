@@ -1,0 +1,28 @@
+name: Build playbook
+# Manual trigger only: the PDFs are committed, so building on every push would bloat the repo.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: playbook
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: typst-community/setup-typst@v4
+        with:
+          typst-version: "0.14.2"
+      - name: Install pandoc and poppler
+        run: |
+          curl -fsSL -o /tmp/pandoc.deb https://github.com/jgm/pandoc/releases/download/3.8.2/pandoc-3.8.2-1-amd64.deb
+          sudo dpkg -i /tmp/pandoc.deb
+          sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+      - run: pdf/build-playbook.sh
+      - name: Commit PDFs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add pdf/*.pdf printouts/reference-printables.pdf
+          git diff --cached --quiet || git commit -m "Rebuild playbook PDFs"
+          git pull --rebase && git push
